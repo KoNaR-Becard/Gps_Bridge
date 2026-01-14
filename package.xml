@@ -4,7 +4,7 @@
   <name>gps_bridge</name>
   <version>0.1.0</version>
   <description>TODO: Package description</description>
-  <maintainer>Kostya-Iva</maintainer>
+  <maintainer email="konarrobotics@gmail.com">Kostya-Iva</maintainer>
   <license>TODO: License declaration</license>
   
   <buildtool_depend>ament_cmake</buildtool_depend>
